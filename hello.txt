@@ -1,0 +1,10 @@
+ Volume in drive G is APPLICATION HARDDISK
+ Volume Serial Number is 0AE8-C66D
+
+ Directory of G:\Junk\ergiouhgdfgbhijsdflgjkbhdflgkjn
+
+08/01/2026  02:10    <DIR>          .
+08/01/2026  02:05    <DIR>          ..
+08/01/2026  02:10                 0 hello.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  7,369,382,821,888 bytes free
